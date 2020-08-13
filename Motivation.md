@@ -2,7 +2,6 @@
 
 - Showing many small thumbnails in the browser is inefficient
   - fetching many small images through the internet is slower than its payload size
-  - 
 
 ## Verification
 
@@ -13,7 +12,7 @@
   - disable cache
   - throttle in Chrome dev tools; 3G mobile
 - Validation
-  - Check with 
+  - Check with timing on Chrome devtools
 
 
 ## Required resources
