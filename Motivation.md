@@ -11,6 +11,7 @@
 ## Control environment
 
 - Display over the internet
+  - A json file containing 200 thumbnail urls
   - React components with `img` tag
   - Initial loading without cache
   - 200 thumbnail images 99% jpeg (256x256) in the local server
