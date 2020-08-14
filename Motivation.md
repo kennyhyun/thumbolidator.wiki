@@ -10,7 +10,7 @@
 
 ## Control environment
 
-- Display
+- Display over the internet
   - React component with `img` tag
   - Initial loading without cache
   - 200 thumbnail images 99% jpeg (256x256) in the local server
