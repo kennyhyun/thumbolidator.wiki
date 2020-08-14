@@ -17,6 +17,12 @@
   - 200 thumbnail images 99% jpeg (256x256) in the local server
   - Throttle network in Chrome dev tools; 3G fast
   - Check timing on Chrome devtools
+    - check stats
+      - kB transfered
+      - kB resources
+      - Finish time (s)
+      - DOM Content loaded time (s)
+      - Load time (s)
 - Thumbnail creation
   - [Sharp](https://sharp.pixelplumbing.com/) ; https://github.com/lovell/sharp
   - create 200 images from phone camera
