@@ -26,4 +26,9 @@ TODO:
 
 ### Disksize
 
+- Put all the generated files into a blank partitions
+- Check free disk size difference
+
+#### Result
 TODO:
+
