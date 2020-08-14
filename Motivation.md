@@ -38,3 +38,15 @@
 ## Required resources
 
 - 200 copyright free images; take with my phone (G8Thinq)
+
+## Idea
+
+- Consolidate a certain number of thumbnails in a big image
+- provide meta data(width/height) with url
+
+## Possible Applications
+
+- Google photo like photo service in NAS
+  - save hundreds of gigabytes of original photo images
+  - provide an overview with thumbnails
+  - select multiple files and manipulate (move/export/downloads etc.)
