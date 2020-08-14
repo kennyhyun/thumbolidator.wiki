@@ -11,7 +11,7 @@
 ## Control environment
 
 - Display over the internet
-  - React component with `img` tag
+  - React components with `img` tag
   - Initial loading without cache
   - 200 thumbnail images 99% jpeg (256x256) in the local server
   - Throttle network in Chrome dev tools; 3G fast
